@@ -1,0 +1,8 @@
+{
+  "name": "District-Dash",
+  "description": "Coos Bay School District Parent/Board facing dashboard built around narrative explanation and whole district student academics. (Data sources include STAR Mathematics, STAR ELA, and Synergy Attendance.)",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
